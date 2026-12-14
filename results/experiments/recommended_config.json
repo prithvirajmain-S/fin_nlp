@@ -1,0 +1,22 @@
+{
+  "CHUNK_WORDS": {
+    "value": 500,
+    "why": "best answer accuracy + hit@5 (0.542, 0.958); ties -> faster build"
+  },
+  "EMBED_MODEL": {
+    "value": "BAAI/bge-small-en-v1.5",
+    "why": "best adaptive hit@5/MRR (0.917/0.889); ties -> faster to embed (436.4s)"
+  },
+  "TOP_K": {
+    "value": 20,
+    "why": "answer accuracy 0.5 + hit@k 1.0; ties -> lower latency (k >= 3 so conflicts across documents stay visible)"
+  },
+  "INDEX_TYPE": {
+    "value": "exact",
+    "why": "3915 vectors: exact search is fast enough and loses no neighbours; HNSW only pays off at larger scale (see 200k test)"
+  },
+  "GENERATOR": {
+    "value": "extractive",
+    "why": "extractive (no LLM) (5 chunks): accuracy 0.417 at 0.715s/answer; best accuracy, ties -> fastest"
+  }
+}

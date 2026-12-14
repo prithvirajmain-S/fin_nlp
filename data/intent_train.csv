@@ -1,0 +1,78 @@
+query,intent
+What was Microsoft's revenue in the last quarter?,lookup
+How much net income did Amazon report for fiscal 2024?,lookup
+What were total net sales for the quarter ended March 31?,lookup
+Give me the diluted EPS for Q3,lookup
+What is the operating income reported in the annual report?,lookup
+How much gross profit did the company make last year?,lookup
+Report the total revenues for the three months ended September 30,lookup
+What did Meta report as net income in its latest 10-Q?,lookup
+What was the company's revenue for fiscal year 2023?,lookup
+Find the exact figure for "income from operations",lookup
+What were Google's total revenues in Q1?,lookup
+How large was the net loss for the period?,lookup
+What was the gross margin dollar amount reported?,lookup
+Tell me Intel's quarterly revenue,lookup
+What revenue did the firm book in the second quarter?,lookup
+Why did gross margin decline this quarter?,explanation
+What drove the increase in operating expenses?,explanation
+Explain the main risk factors mentioned in the annual report,explanation
+How does the company describe demand for its products?,explanation
+What reasons does management give for lower deliveries?,explanation
+Describe the impact of tariffs on the business,explanation
+Why did revenue fall compared with last year?,explanation
+How is the company affected by interest rates?,explanation
+What does management say about supply chain constraints?,explanation
+Explain the outlook given in the press release,explanation
+What factors affected profitability?,explanation
+How does the firm explain the decline in margins?,explanation
+What is the strategy for artificial intelligence products?,explanation
+Describe the main legal proceedings disclosed,explanation
+How did revenue change between Q1 and Q2?,temporal
+What was the growth in net income from 2024 to 2025?,temporal
+How has operating income developed over the last three quarters?,temporal
+By how much did sales increase from the March quarter to the June quarter?,temporal
+Show the trend of gross profit over time,temporal
+Did EPS increase or decrease between the two periods?,temporal
+What is the year-over-year change in revenue?,temporal
+How much did net income decline from the first quarter to the second quarter?,temporal
+Track revenue from fiscal 2024 to fiscal 2025,temporal
+What was the percentage change in operating income between the quarters ended June and September?,temporal
+How did quarterly revenue evolve during 2025?,temporal
+Has profitability improved since last year?,temporal
+Who is the chief financial officer of the company?,relationship
+Who is the CEO?,relationship
+Which executives signed the annual report?,relationship
+Who are the main suppliers mentioned?,relationship
+Which customers account for a large share of revenue?,relationship
+What subsidiaries does the company have?,relationship
+Who is the chairman of the board?,relationship
+Which companies did the firm acquire?,relationship
+Who is the principal accounting officer?,relationship
+Which partners does the company work with on manufacturing?,relationship
+Who signed the certification as chief executive officer?,relationship
+Which directors are listed in the filing?,relationship
+Compare the revenue of Microsoft and Google for the latest quarter,comparison
+Which company had higher net income: Amazon or Meta?,comparison
+Is Intel's operating income lower than AMD's?,comparison
+Compare gross profit between the two firms,comparison
+Which of the companies reported the largest revenue?,comparison
+How does Oracle's EPS compare with IBM's?,comparison
+Which firm had more revenue in fiscal 2025?,comparison
+Microsoft versus Google: who earned more profit?,comparison
+Compare operating income of the three companies,comparison
+Which company was more profitable last quarter?,comparison
+Did Amazon or Walmart report higher net sales?,comparison
+Rank the companies by revenue,comparison
+Do the documents report different revenue figures?,conflict
+Why do two filings show different net income numbers?,conflict
+Are there contradictions between the press release and the 10-Q?,conflict
+Is the revenue figure in the press release consistent with the quarterly report?,conflict
+Which sources disagree about operating income?,conflict
+Do the annual and quarterly reports conflict on EPS?,conflict
+Are the reported net sales numbers inconsistent across documents?,conflict
+Find conflicting statements about gross profit,conflict
+Why does the press release revenue differ from the 10-K?,conflict
+Is there any inconsistency in the reported profit?,conflict
+Do different filings disagree on the company's earnings?,conflict
+Check whether the reported revenue numbers contradict each other,conflict

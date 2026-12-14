@@ -1,0 +1,53 @@
+{
+  "model": "distilroberta-base",
+  "params_millions": 82.1,
+  "accuracy": 0.721,
+  "macro_f1": 0.7183523977733994,
+  "train_seconds": 507.9,
+  "inference_ms_per_pair": 17.54,
+  "device": "cpu",
+  "report": {
+    "entailment": {
+      "precision": 0.7506527415143603,
+      "recall": 0.7986111111111112,
+      "f1-score": 0.7738896366083445,
+      "support": 720.0
+    },
+    "neutral": {
+      "precision": 0.6357039187227866,
+      "recall": 0.7075928917609047,
+      "f1-score": 0.6697247706422018,
+      "support": 619.0
+    },
+    "contradiction": {
+      "precision": 0.7871559633027523,
+      "recall": 0.649016641452345,
+      "f1-score": 0.7114427860696517,
+      "support": 661.0
+    },
+    "accuracy": 0.721,
+    "macro avg": {
+      "precision": 0.7245042078466332,
+      "recall": 0.7184068814414536,
+      "f1-score": 0.7183523977733994,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.7271403956614318,
+      "recall": 0.721,
+      "f1-score": 0.7210119264887854,
+      "support": 2000.0
+    }
+  },
+  "baselines": {
+    "majority_accuracy": 0.3095,
+    "tfidf_lr_accuracy": 0.463,
+    "tfidf_lr_macro_f1": 0.4646260713648192
+  },
+  "n_train": 8000,
+  "n_test": 2000,
+  "epochs": 1,
+  "lr": 3e-05,
+  "batch_size": 16,
+  "max_len": 128
+}

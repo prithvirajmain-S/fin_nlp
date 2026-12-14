@@ -1,0 +1,323 @@
+{
+  "documents": 36,
+  "chunks": 1673,
+  "claims": 1959,
+  "entities": 28684,
+  "relations": 7118,
+  "graph_nodes": 5810,
+  "formats": {
+    "txt": 15,
+    "pdf": 15,
+    "html": 6
+  },
+  "doc_types": {
+    "quarterly_report": 15,
+    "press_release": 15,
+    "annual_report": 6
+  },
+  "build_seconds": 253.0,
+  "incremental_2_docs_seconds": 1.7,
+  "add_report": [
+    {
+      "doc_id": "TSLA_10-K_2026-01-29",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "TSLA",
+      "near_dup_score": 0.0
+    },
+    {
+      "doc_id": "TSLA_10-K_2025-01-30",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "TSLA",
+      "near_dup_score": 0.477
+    },
+    {
+      "doc_id": "TSLA_10-Q_2026-10-22",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "TSLA",
+      "near_dup_score": 0.148
+    },
+    {
+      "doc_id": "TSLA_10-Q_2026-07-23",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "TSLA",
+      "near_dup_score": 0.594
+    },
+    {
+      "doc_id": "TSLA_10-Q_2026-04-23",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "TSLA",
+      "near_dup_score": 0.555
+    },
+    {
+      "doc_id": "TSLA_10-Q_2025-10-23",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "TSLA",
+      "near_dup_score": 0.391
+    },
+    {
+      "doc_id": "TSLA_10-Q_2025-07-24",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "TSLA",
+      "near_dup_score": 0.555
+    },
+    {
+      "doc_id": "TSLA_8-K_2026-10-21",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "TSLA",
+      "near_dup_score": 0.016
+    },
+    {
+      "doc_id": "TSLA_8-K_2026-10-02",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "TSLA",
+      "near_dup_score": 0.0
+    },
+    {
+      "doc_id": "TSLA_8-K_2026-07-22",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "TSLA",
+      "near_dup_score": 0.211
+    },
+    {
+      "doc_id": "TSLA_8-K_2026-07-02",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "TSLA",
+      "near_dup_score": 0.461
+    },
+    {
+      "doc_id": "TSLA_8-K_2026-04-22",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "TSLA",
+      "near_dup_score": 0.211
+    },
+    {
+      "doc_id": "NVDA_10-K_2026-02-25",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "NVDA",
+      "near_dup_score": 0.047
+    },
+    {
+      "doc_id": "NVDA_10-K_2025-02-26",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "NVDA",
+      "near_dup_score": 0.57
+    },
+    {
+      "doc_id": "NVDA_10-Q_2026-12-09",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "NVDA",
+      "near_dup_score": 0.172
+    },
+    {
+      "doc_id": "NVDA_10-Q_2026-08-26",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "NVDA",
+      "near_dup_score": 0.336
+    },
+    {
+      "doc_id": "NVDA_10-Q_2026-05-20",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "NVDA",
+      "near_dup_score": 0.43
+    },
+    {
+      "doc_id": "NVDA_10-Q_2025-11-19",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "NVDA",
+      "near_dup_score": 0.5
+    },
+    {
+      "doc_id": "NVDA_10-Q_2025-08-27",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "NVDA",
+      "near_dup_score": 0.484
+    },
+    {
+      "doc_id": "NVDA_8-K_2026-11-17",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "NVDA",
+      "near_dup_score": 0.016
+    },
+    {
+      "doc_id": "NVDA_8-K_2026-08-26",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "NVDA",
+      "near_dup_score": 0.094
+    },
+    {
+      "doc_id": "NVDA_8-K_2026-05-20",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "NVDA",
+      "near_dup_score": 0.203
+    },
+    {
+      "doc_id": "NVDA_8-K_2026-02-25",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "NVDA",
+      "near_dup_score": 0.133
+    },
+    {
+      "doc_id": "NVDA_8-K_2025-11-19",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "NVDA",
+      "near_dup_score": 0.109
+    },
+    {
+      "doc_id": "AAPL_10-K_2026-11-03",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "AAPL",
+      "near_dup_score": 0.031
+    },
+    {
+      "doc_id": "AAPL_10-K_2025-10-31",
+      "status": "added",
+      "doc_type": "annual_report",
+      "company": "AAPL",
+      "near_dup_score": 0.57
+    },
+    {
+      "doc_id": "AAPL_10-Q_2026-07-31",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "AAPL",
+      "near_dup_score": 0.234
+    },
+    {
+      "doc_id": "AAPL_10-Q_2026-05-01",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "AAPL",
+      "near_dup_score": 0.453
+    },
+    {
+      "doc_id": "AAPL_10-Q_2026-01-30",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "AAPL",
+      "near_dup_score": 0.43
+    },
+    {
+      "doc_id": "AAPL_10-Q_2025-08-01",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "AAPL",
+      "near_dup_score": 0.398
+    },
+    {
+      "doc_id": "AAPL_10-Q_2025-05-02",
+      "status": "added",
+      "doc_type": "quarterly_report",
+      "company": "AAPL",
+      "near_dup_score": 0.438
+    },
+    {
+      "doc_id": "AAPL_8-K_2026-11-02",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "AAPL",
+      "near_dup_score": 0.023
+    },
+    {
+      "doc_id": "AAPL_8-K_2026-07-30",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "AAPL",
+      "near_dup_score": 0.219
+    },
+    {
+      "doc_id": "AAPL_8-K_2026-04-30",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "AAPL",
+      "near_dup_score": 0.211
+    },
+    {
+      "doc_id": "AAPL_8-K_2026-01-29",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "AAPL",
+      "near_dup_score": 0.32
+    },
+    {
+      "doc_id": "AAPL_8-K_2025-10-30",
+      "status": "added",
+      "doc_type": "press_release",
+      "company": "AAPL",
+      "near_dup_score": 0.164
+    }
+  ],
+  "doc_classifier": {
+    "rule_accuracy": 0.5833333333333334,
+    "tfidf_lr_accuracy": 1.0,
+    "n_docs": 36
+  },
+  "near_duplicate_scores": {
+    "TSLA_10-K_2026-01-29": 0.0,
+    "TSLA_10-K_2025-01-30": 0.477,
+    "TSLA_10-Q_2026-10-22": 0.148,
+    "TSLA_10-Q_2026-07-23": 0.594,
+    "TSLA_10-Q_2026-04-23": 0.555,
+    "TSLA_10-Q_2025-10-23": 0.391,
+    "TSLA_10-Q_2025-07-24": 0.555,
+    "TSLA_8-K_2026-10-21": 0.016,
+    "TSLA_8-K_2026-10-02": 0.0,
+    "TSLA_8-K_2026-07-22": 0.211,
+    "TSLA_8-K_2026-07-02": 0.461,
+    "TSLA_8-K_2026-04-22": 0.211,
+    "NVDA_10-K_2026-02-25": 0.047,
+    "NVDA_10-K_2025-02-26": 0.57,
+    "NVDA_10-Q_2026-12-09": 0.172,
+    "NVDA_10-Q_2026-08-26": 0.336,
+    "NVDA_10-Q_2026-05-20": 0.43,
+    "NVDA_10-Q_2025-11-19": 0.5,
+    "NVDA_10-Q_2025-08-27": 0.484,
+    "NVDA_8-K_2026-11-17": 0.016,
+    "NVDA_8-K_2026-08-26": 0.094,
+    "NVDA_8-K_2026-05-20": 0.203,
+    "NVDA_8-K_2026-02-25": 0.133,
+    "NVDA_8-K_2025-11-19": 0.109,
+    "AAPL_10-K_2026-11-03": 0.031,
+    "AAPL_10-K_2025-10-31": 0.57,
+    "AAPL_10-Q_2026-07-31": 0.234,
+    "AAPL_10-Q_2026-05-01": 0.453,
+    "AAPL_10-Q_2026-01-30": 0.43,
+    "AAPL_10-Q_2025-08-01": 0.398,
+    "AAPL_10-Q_2025-05-02": 0.438,
+    "AAPL_8-K_2026-11-02": 0.023,
+    "AAPL_8-K_2026-07-30": 0.219,
+    "AAPL_8-K_2026-04-30": 0.211,
+    "AAPL_8-K_2026-01-29": 0.32,
+    "AAPL_8-K_2025-10-30": 0.164
+  },
+  "timings_last_batch": {
+    "load_dedup_s": 0.033881187438964844,
+    "bm25_s": 0.00878000259399414,
+    "embed_s": 1.3724191188812256,
+    "ner_claims_s": 0.2960469722747803
+  }
+}

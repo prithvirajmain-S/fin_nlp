@@ -1,0 +1,7 @@
+llm,context_chunks,answer_acc,latency_s,note
+Qwen2.5-0.5B-Instruct,2,0.0,72.1,
+Qwen2.5-0.5B-Instruct,4,0.0,132.4,
+Qwen2.5-0.5B-Instruct,8,0.0,320.1,
+Qwen2.5-1.5B-Instruct,2,0.0,814.8,
+Qwen2.5-1.5B-Instruct,4,,,stopped: >800 s/answer on laptop CPU
+extractive (no LLM),5,0.417,0.715,"from experiment C, k=5"

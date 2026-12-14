@@ -1,0 +1,3 @@
+{"type": "manual", "intent": "relationship", "query": "Who is the chief financial officer of Tesla?", "gold_answer": "Vaibhav Taneja", "relevant_docs": [], "note": "CHECK in the latest 10-K signature page before using"}
+{"type": "manual", "intent": "relationship", "query": "Who is the chief financial officer of NVIDIA?", "gold_answer": "Colette Kress", "relevant_docs": [], "note": "CHECK in the latest 10-K signature page before using"}
+{"type": "manual", "intent": "relationship", "query": "Who is the chief financial officer of Apple?", "gold_answer": "Kevan Parekh", "relevant_docs": [], "note": "CHECK in the latest 10-K signature page before using"}

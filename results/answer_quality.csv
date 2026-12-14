@@ -1,0 +1,8 @@
+system,accuracy,abstain_rate,wrong_answer_rate,mean_latency_s
+FULL (adaptive + decomposition + filters + verification),0.807,0.123,0.158,3.523
+"BASELINE: dense top-k, no router/decomposition/verification",0.544,0.158,0.351,0.112
+ABLATION - verification,0.807,0.053,0.193,0.128
+ABLATION - decomposition,0.561,0.123,0.404,3.133
+ABLATION - company/period filters,0.807,0.123,0.158,3.224
+ABLATION - intent model (keyword rules instead),0.789,0.105,0.175,3.604
+ABLATION - router (fixed hybrid fusion),0.596,0.123,0.368,2.94

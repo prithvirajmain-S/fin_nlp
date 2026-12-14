@@ -1,0 +1,53 @@
+{
+  "model": "google/electra-small-discriminator",
+  "params_millions": 13.5,
+  "accuracy": 0.607,
+  "macro_f1": 0.5943693604602186,
+  "train_seconds": 164.2,
+  "inference_ms_per_pair": 8.17,
+  "device": "cpu",
+  "report": {
+    "entailment": {
+      "precision": 0.6522248243559718,
+      "recall": 0.7736111111111111,
+      "f1-score": 0.7077509529860229,
+      "support": 720.0
+    },
+    "neutral": {
+      "precision": 0.5392156862745098,
+      "recall": 0.6219709208400647,
+      "f1-score": 0.5776444111027756,
+      "support": 619.0
+    },
+    "contradiction": {
+      "precision": 0.6296296296296297,
+      "recall": 0.4114977307110439,
+      "f1-score": 0.4977127172918573,
+      "support": 661.0
+    },
+    "accuracy": 0.607,
+    "macro avg": {
+      "precision": 0.6070233800867038,
+      "recall": 0.6023599208874065,
+      "f1-score": 0.5943693604602186,
+      "support": 2000.0
+    },
+    "weighted avg": {
+      "precision": 0.6097807842627032,
+      "recall": 0.607,
+      "f1-score": 0.5980653413762361,
+      "support": 2000.0
+    }
+  },
+  "baselines": {
+    "majority_accuracy": 0.3095,
+    "tfidf_lr_accuracy": 0.463,
+    "tfidf_lr_macro_f1": 0.4646260713648192
+  },
+  "n_train": 8000,
+  "n_test": 2000,
+  "epochs": 1,
+  "lr": 3e-05,
+  "batch_size": 16,
+  "max_len": 128
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "company": "TSLA",
+    "metric": "net_income",
+    "end": "2024-12-31",
+    "values": [
+      7091000000.0,
+      7153000000.0
+    ]
+  },
+  {
+    "company": "TSLA",
+    "metric": "net_income",
+    "end": "2025-12-31",
+    "values": [
+      3794000000.0,
+      3855000000.0
+    ]
+  }
+]

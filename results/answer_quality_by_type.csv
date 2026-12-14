@@ -1,0 +1,8 @@
+system,change,compare,conflict,lookup,unanswerable
+FULL (adaptive + decomposition + filters + verification),1.0,1.0,0.167,0.812,1.0
+"BASELINE: dense top-k, no router/decomposition/verification",0.0,0.0,0.0,0.875,0.6
+ABLATION - verification,1.0,1.0,0.333,0.844,0.6
+ABLATION - decomposition,0.0,0.0,0.167,0.812,1.0
+ABLATION - company/period filters,1.0,1.0,0.167,0.812,1.0
+ABLATION - intent model (keyword rules instead),1.0,1.0,0.167,0.812,0.8
+ABLATION - router (fixed hybrid fusion),0.0,0.0,0.167,0.875,1.0

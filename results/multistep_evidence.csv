@@ -1,0 +1,15 @@
+id,type,correct,documents_used,single_passage_sufficient
+test032,change,True,2,True
+test033,change,True,2,False
+test034,change,True,2,True
+test035,change,True,2,True
+test036,change,True,2,True
+test037,change,True,2,False
+test038,change,True,2,True
+test039,change,True,2,True
+test040,compare,True,2,True
+test041,compare,True,2,False
+test042,compare,True,2,False
+test043,compare,True,2,False
+test044,compare,True,2,True
+test045,compare,True,2,True
