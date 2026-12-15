@@ -115,7 +115,7 @@ def finetune(base, train, test, out_dir, epochs, bs, lr, max_len):
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser()                             
     ap.add_argument("--base", default=config.NLI_BASE_MODEL)
     ap.add_argument("--out", default=str(config.NLI_MODEL_DIR))
     ap.add_argument("--n_train", type=int, default=20000)
@@ -123,7 +123,7 @@ def main():
     ap.add_argument("--epochs", type=int, default=1)
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--lr", type=float, default=3e-5)
-    ap.add_argument("--max_len", type=int, default=128)
+    ap.add_argument("--max_len", type=int, default=128) 
     a = ap.parse_args()
 
     print("Loading MultiNLI ...")
