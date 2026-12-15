@@ -41,7 +41,7 @@ NEAR_DUP_THRESHOLD = 0.85  # MinHash Jaccard: above this = near-duplicate
 MINHASH_PERM = 128
 
 # ---------- retrieval ----------
-EMBED_MODEL = 'BAAI/bge-small-en-v1.5'  # tested in step 6
+EMBED_MODEL = 'BAAI/bge-small-en-v1.5'  # tested in step 6  #'sentence-transformers/all-MiniLM-L6-v2'
 INDEX_TYPE = 'exact'     # "exact" (FAISS flat) or "hnsw" (approximate)
 TOP_K = 20                # tested in step 6
 RRF_K = 60               # reciprocal rank fusion constant
