@@ -123,7 +123,7 @@ def main():
     ap.add_argument("--epochs", type=int, default=1)
     ap.add_argument("--bs", type=int, default=16)
     ap.add_argument("--lr", type=float, default=3e-5)
-    ap.add_argument("--max_len", type=int, default=128) 
+    ap.add_argument("--max_len", type=int, default=128) #token
     a = ap.parse_args()
 
     print("Loading MultiNLI ...")
